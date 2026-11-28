@@ -109,8 +109,3 @@ Reconocer los límites del proyecto es parte del diseño, no una debilidad.
 - **RNF5 — Backup cifrado**: el usuario puede exportar sus datos a un archivo
   cifrado; no existe exportación en texto plano.
 
----
-
-
-
-El programa se organiza en tres capas que no se conocen entre sí directamente:
